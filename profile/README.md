@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>Where Farsi meets EPUB.</b><br>
-  Free Farsi books for e-readers, and the open-source tools behind them.
+  Farsi books for e-readers, and the open-source tools behind them.
 </p>
 
 <p align="center">
